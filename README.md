@@ -1,4 +1,4 @@
-# Rotik Panel Agents
+# Panel Agents
 
 Painel fullstack para acompanhar agentes de IA por cliente, registrar execuções e impedir consumo acima
 da cota mensal contratada.
